@@ -1,13 +1,13 @@
 ## THE BAD
-This whas the first intent of create a AI robot with the hability of solve a maze by itself, but, it only worked once and then never again.
+This was the first attempt to create an AI robot with the ability to solve a maze by itself, but, it only worked once and never worked again.
 
 ## Desing problems
-* The first problem was apear with the L298N module, we have never worked with it and it have some little issues like: 
+* The first problem apepared with the L298N module; we had never worked with it and it had a few minor issues, such as: 
     * If the screws weren't tightened properly or the wires used were too thin, they would often come loose—causing the module, or sometimes the motors, to disconnect.
-    * The electrical consume was a really headache, beacause it's make the ESP reset a couple of times before we separate the circuits.
-    * It was really big, and even when we use a big car chasis, the use of jumpers was really cumbersome, and we need to use it because of the module.
-* The second issue concerned the batteries; they were not sufficient to power the entire circuitr (ESP, L298N, motors and sensors) on their own.
-* The screws we used to secure certain parts, sush as the baterry holder and the motores, were very long, which limited mobility.
+    * The power consumption was a real headache, beacause it made the ESP reset a couple of times before we separated the circuits.
+    * It was quite big, and even though we use a large car chassis, ussing jumper wires was really cumbersome, and we had to use them because of the module.
+* The second issue concerned the batteries; they were not sufficient to power the entire circuitry (ESP32-S3, L298N, motors and sensors) on their own.
+* The screws we used to secure certain parts, sush as the battery holder and the motors, were very long, which limited mobility.
 
 ## Advices 
 * Use 2 circuits: one for the ESP, and another for the module, the motors, and the sensors. Each of them must have its own power supply, no bigger than 5V to not burn any component.
