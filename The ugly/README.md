@@ -15,3 +15,6 @@ The second version or our robot, this were functional, and the user can decide i
 ## Schematic
 
 ![Schematic of "The Ugly"](./Schematic.png)
+
+## The Ugly working
+[Demonstration of the robot](./The%20ugly.gif)
