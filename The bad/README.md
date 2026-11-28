@@ -13,3 +13,8 @@ This whas the first intent of create a AI robot with the hability of solve a maz
 * Use 2 circuits: one for the ESP, and another for the module, the motors, and the sensors. Each of them must have its own power supply, no bigger than 5V to not burn any component.
 * To avoid the problems with the screws in the L298N module, every wire you use in the blue and green part of it, are the same width each of them.
 * To avoid the problem with the length of the screws and the chassis, try to not use screws that are more than 3mm longer than needed.
+
+## Schematic
+* If you want to do your own version of "The bad", in the next schematic you will find how the connections are made.
+
+![Schematic of the sistem](./The%20bad.jpeg)
