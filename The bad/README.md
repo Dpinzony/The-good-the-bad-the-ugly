@@ -17,4 +17,8 @@ This whas the first intent of create a AI robot with the hability of solve a maz
 ## Schematic
 * If you want to do your own version of "The bad", in the next schematic you will find how the connections are made.
 
-![Schematic of the sistem](./The%20bad.jpeg)
+![Schematic of the sistem](./Schematic.png)
+
+* And how "The bad" Look while we were building it.
+
+![Image of "the bad"](./The%20bad.jpeg)
