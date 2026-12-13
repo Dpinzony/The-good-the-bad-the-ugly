@@ -23,3 +23,4 @@ Three versions of a micromouse-like AI robot, one bad and nonfunctional, one ugl
 
 ## Disclaimer
 This project is only for educational purposes only; it is not intended for competitions.
+The attached chassis blueprint was not developed by us. It is freely available online and has been included here to save you the search.
