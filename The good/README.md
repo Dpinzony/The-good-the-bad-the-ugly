@@ -8,6 +8,15 @@ This is the final and best version of the robot we could create with the time an
 
 * Due to current fluctuations from the batteries, we replaced them with a power bank for more stable power delivery.
 
+## COMPONENTS USED
+| Component | Quantity | Role in the Project |
+| :--- | :---: | :--- |
+| ESP32-S3 SuperMini | 1 | Main microcontroller of the robot |
+| DRV8833 Motor Driver | 1 | Dual DC motor driver |
+| HC-SR04 Sensor | 3 | Ultrasonic sensors for obstacle detection |
+| Yellow DC Gear Motors | 2 | Chassis traction and movement |
+| Power Bank | 1 | Main power supply |
+
 ## SCHEMATIC
 
 ![schematic of "the good"](./the-good-schematic.png)

@@ -12,6 +12,16 @@ The second version or our robot, this were functional, and the user can decide i
 * In this case we advise you to follow the same advice we gave in the advice section of the previous version, "The Bad."
 * Make sure you have enough space on your perfboard if you want to replace any components.
 
+## Components used
+| Component | Quantity | Role in the Project |
+| :--- | :---: | :--- |
+| ESP32-S3 | 1 | Main microcontroller of the robot |
+| DRV8833 Motor Driver | 1 | Dual DC motor driver |
+| HC-SR04 Sensor | 3 | Ultrasonic sensors for obstacle detection |
+| Yellow DC Gear Motors | 2 | Chassis traction and movement |
+| AA Batteries | 6 | Main power supply |
+
+
 ## Schematic
 
 ![Schematic of "The Ugly"](./Schematic.png)

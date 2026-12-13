@@ -14,6 +14,17 @@ This was the first attempt to create an AI robot with the ability to solve a maz
 * To avoid the problems with the screws in the L298N module, every wire you use in the blue and green part of it, are the same width each of them.
 * To avoid the problem with the length of the screws and the chassis, try to not use screws that are more than 3mm longer than needed.
 
+## COMPONENTS USED
+| Component | Quantity | Role in the Project |
+| :--- | :---: | :--- |
+| ESP32-S3 | 1 | Main microcontroller of the robot |
+| L298N Module | 1 | Dual DC motor driver |
+| HC-SR04 Sensor | 3 | Ultrasonic sensors for obstacle detection |
+| Yellow DC Gear Motors | 2 | Chassis traction and movement |
+| AA Batteries | 4 | Main power supply |
+
+
+
 ## Schematic
 * If you want to do your own version of "The bad", in the next schematic you will find how the connections are made.
 
